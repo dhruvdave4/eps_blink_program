@@ -131,8 +131,8 @@ void app_main(void)
     configure_led();
     configure_button();
 //  with  freertos task programmingm 
-xTaskCreate(led_task, "LED Task", 2048, NULL, 5, NULL);
-xTaskCreate(button_task, "Button Task", 2048, NULL, 5, NULL);
+    xTaskCreate(led_task, "LED Task", 2048, NULL, 5, NULL);
+    xTaskCreate(button_task, "Button Task", 2048, NULL, 5, NULL);
 
 }
         
